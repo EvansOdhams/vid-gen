@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.python-version
+
+# Virtual env
+.venv/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+
+# Build/test
+.pytest_cache/
+.mypy_cache/
+coverage/
+
+# Local data and generated outputs
+out/
+assets/
+*.mp4
+*.wav
+*.mp3
+*.avi
+*.mov
+*.webm

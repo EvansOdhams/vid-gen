@@ -1,0 +1,8 @@
+moviepy==1.0.3
+imageio==2.34.1
+imageio-ffmpeg==0.4.9
+Pillow==10.4.0
+PyYAML==6.0.2
+numpy==2.1.1
+rich==13.9.1
+streamlit==1.39.0
